@@ -1,6 +1,6 @@
 # About
 
-[![Build status](https://github.com/rgl/dell-drivers-scraper/workflows/build/badge.svg)](https://github.com/rgl/dell-drivers-scraper/actions?query=workflow%3Abuild)
+[![Build status](https://github.com/rgl/dell-drivers-scraper/actions/workflows/build.yml/badge.svg)](https://github.com/rgl/dell-drivers-scraper/actions/workflows/build.yml)
 
 This scrapes the Dell Product Drivers page into a JSON data file.
 

@@ -135,7 +135,9 @@ async function main(options) {
         const [page] = await browser.pages();
 
         log("Setting the browser user agent...");
-        await page.setUserAgent("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36");
+        await page.setUserAgent({
+            userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        });
 
         log("Setting the browser viewport...");
         await page.setViewport({

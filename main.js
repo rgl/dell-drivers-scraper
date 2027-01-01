@@ -147,7 +147,7 @@ async function main(options) {
         });
 
         try {
-            const product = "optiplex-7060-desktop";
+            const product = "optiplex-7060-micro";
             const scrapePath = `data/${product}.json`;
 
             log(`Scraping ${product}...`);

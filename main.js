@@ -46,6 +46,13 @@ async function getDrivers(page, product) {
         await page.waitForNavigation();
     }
 
+    log("Waiting for the page to load...");
+    await page.locator("#dnd-list-tabs button#dnd-list-tab-p-st").click();
+
+    log("Selecting the Windows 11 operating system...");
+    await page.locator("#dnd-os-dropdown button.dds__dropdown__chevron").click();
+    await page.locator('#dnd-os-dropdown ::-p-aria([role="option"][name="Windows 11"])').click();
+
     log("Waiting for the downloads table...");
     await page.locator("#dnd-list-tabs button#dnd-list-tab-p-pc").click();
     await page.waitForSelector("#driver-list-table #dnd-list-tab1 div.dds__td span.dds__table__cell::-p-text(BIOS)");

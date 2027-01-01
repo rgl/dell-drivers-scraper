@@ -1,12 +1,5 @@
 [
     {
-        "name": "ADATA Solid-State Drive Firmware Update for SU810NS38 SATA 128 GB and SU810NS38 SATA 256 GB",
-        "category": "Storage",
-        "importance": "optional",
-        "date": "2020-07-13T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06373832M/3/Adata%20SU810%208R9T2_ZPE.exe"
-    },
-    {
         "name": "AMD Radeon R5 430 Graphics Driver",
         "category": "Video",
         "importance": "recommended",
@@ -14,25 +7,11 @@
         "url": "https://dl.dell.com/FOLDER08031626M/3/AMD-Radeon-R5-430-Graphics-Driver_KWT1N_WIN64_27.20.20904.4000_A00_02.EXE"
     },
     {
-        "name": "AMD Radeon R5 430/RX 550 Graphics Driver",
-        "category": "Video",
-        "importance": "recommended",
-        "date": "2018-05-23T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER04980209M/6/AMD-Radeon-R5-430-RX-550-Graphics-Driver_H87XJ_WIN_17.400.2815_A01_02.EXE"
-    },
-    {
         "name": "AMD Radeon R550/R540/RX 640/RX 550 Graphics Driver",
         "category": "Video",
         "importance": "recommended",
         "date": "2022-08-05T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER08805067M/3/AMD-Radeon-R550-R540-RX-640-RX-550-Graphics-Driver_7GYJN_WIN64_30.0.13018.11001_A00_02.EXE"
-    },
-    {
-        "name": "AMD RX 550/RX 640/R5 430 Graphics Driver",
-        "category": "Video",
-        "importance": "recommended",
-        "date": "2020-11-23T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06729110M/3/AMD-RX550-RX640-R5-430-Graphics-Driver_PP116_WIN64_27.20.1032.2_A00_02.EXE"
     },
     {
         "name": "Aquantia 5G Network Add-in Card Driver",
@@ -56,13 +35,6 @@
         "url": "https://dl.dell.com/FOLDER04766918M/4/Cypress-USB-connector-manager-class-extension-UcmCx_H76XV_WIN64_1.2.1.20_A01.EXE"
     },
     {
-        "name": "DBUtil Removal Utility",
-        "category": "Security",
-        "importance": "critical",
-        "date": "2021-08-02T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07604649M/3/DBUtil-Removal-Utility_8GG09_WIN_2.5.0_A03_02.EXE"
-    },
-    {
         "name": "Dell Client Management Pack Application, v6.3",
         "category": "Systems Management",
         "importance": "optional",
@@ -81,14 +53,14 @@
         "category": "Systems Management",
         "importance": "optional",
         "date": "2023-08-02T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER10385995M/1/7060-R0NN1_Win10_1.0_A13.exe"
+        "url": "https://dl.dell.com/FOLDER10243918M/1/7060-PNKRW_Win11_1.0_A01.exe"
     },
     {
-        "name": "Dell Command | Deploy WinPE 10.0 Driver Pack",
+        "name": "Dell Command | Deploy WinPE 11.0 Driver Pack",
         "category": "Systems Management",
         "importance": "optional",
-        "date": "2026-03-31T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER14355514M/1/WinPE10.0-Drivers-A39-524P6.html"
+        "date": "2026-10-14T00:00:00.000Z",
+        "url": "https://dl.dell.com/FOLDER15124565M/1/WinPE11.0-Drivers-A11-KHF4P.xml"
     },
     {
         "name": "Dell Command | Endpoint Configure for Microsoft Intune",
@@ -161,32 +133,11 @@
         "url": "https://dl.dell.com/FOLDER12077034M/1/OptiPlex_7060_1.32.0.exe"
     },
     {
-        "name": "Dell Security Advisory Update - DSA-2020-059",
-        "category": "Security",
-        "importance": "critical",
-        "date": "2020-04-27T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06200068M/6/Dell-Security-Advisory-Update-DSA-2020-059_1GWG9_WIN64_1.0.0.0_A00_03.EXE"
-    },
-    {
         "name": "Dell SupportAssist OS Recovery Plugin for Dell Update",
         "category": "Application",
         "importance": "recommended",
         "date": "2026-11-04T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER15178808M/1/Dell-SupportAssist-OS-Recovery-Plugin-for-Dell-Update_YV0M0_WIN64_5.5.17.0_A00.EXE"
-    },
-    {
-        "name": "Dell System Firmware Update Utility 64 Bit (For IT Use Only)",
-        "category": "System Utilities",
-        "importance": "optional",
-        "date": "2024-12-13T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER12288556M/1/FlashVer3.3.28.zip"
-    },
-    {
-        "name": "Dell TPM 2.0 Firmware Update Utility",
-        "category": "Security",
-        "importance": "recommended",
-        "date": "2023-07-11T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER10077796M/1/DELLTPM_NPCT750_7.2.2.0_64_v2.exe"
     },
     {
         "name": "Dell Trusted Device",
@@ -201,13 +152,6 @@
         "importance": "optional",
         "date": "2020-07-16T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER06375220M/1/Input_Driver_MTM06_WN64_3.0.0_A04.EXE"
-    },
-    {
-        "name": "Dell Watch Dog Timer Driver",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2019-04-24T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05479375M/1/Dell-Watch-Dog-Timer-Driver_9F8RT_WIN_1.0.0.2_A01.EXE"
     },
     {
         "name": "Dell Watchdog Timer Application",
@@ -227,15 +171,15 @@
         "name": "Dell/Alienware Purchased Apps",
         "category": "Application",
         "importance": "recommended",
-        "date": "2026-09-21T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER14841539M/6/Dell-Alienware-Purchased-Apps_4VHGG_WIN64_1.1.33.0_A00.EXE"
+        "date": "2026-12-16T00:00:00.000Z",
+        "url": "https://dl.dell.com/FOLDER15250191M/4/Dell-Alienware-Purchased-Apps_CK5R6_WIN64_1.2.0.0_A00.EXE"
     },
     {
-        "name": "HGST Jaguar C Series Hard Disk Firmware Update",
-        "category": "Storage",
+        "name": "Dell/Alienware Purchased Apps",
+        "category": "Application",
         "importance": "recommended",
-        "date": "2018-07-04T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05070355M/2/HGST%20Jaguar%20C%20WCT8Y_ZPE.exe"
+        "date": "2026-11-24T00:00:00.000Z",
+        "url": "https://dl.dell.com/FOLDER15263665M/1/Dell-Alienware-Purchased-Apps_NYG63_WIN64_1.1.36.0_A00.EXE"
     },
     {
         "name": "Intel 9560/9260 Bluetooth UWD Driver",
@@ -301,13 +245,6 @@
         "url": "https://dl.dell.com/FOLDER13002406M/4/Intel-Management-Engine-Components-Installer_NP58K_WIN64_2514.7.16.0_A16_03.EXE"
     },
     {
-        "name": "Intel MEMPEK1J016GAD and MEMPEK1J032GAD PCIe NVMe Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-02-04T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06073818M/4/Intel%20MEMPEK1J016GAD_MEMPEK1J032GAD%20N67TJ_ZPE.exe"
-    },
-    {
         "name": "Intel PCIe Ethernet Controller Driver",
         "category": "Network, Ethernet & Wireless",
         "importance": "critical",
@@ -320,13 +257,6 @@
         "importance": "critical",
         "date": "2019-11-15T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER05877897M/5/Intel-PCIe-Ethernet-Network-Driver_VP20T_WIN_24.1.0.0_A13_04.EXE"
-    },
-    {
-        "name": "Intel Pro5450 Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2018-11-23T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05325471M/12/Intel%20SSDSC2KF128256512G8%20and%20SSDSCKKF128256512G8%203GT1X_ZPE.exe"
     },
     {
         "name": "Intel Rapid Storage Technology Application",
@@ -378,97 +308,6 @@
         "url": "https://dl.dell.com/FOLDER11477764M/1/Intel-UHD-Iris-Plus-Graphics-Driver_GPXYY_WIN64_31.0.101.2114_A00.EXE"
     },
     {
-        "name": "Intel Unite Add-in Application for Outlook",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07223629M/3/Intel-Unite-Add-in-Application-for-Outlook_1XNY6_WIN_4.2.25031.0_A00_02.EXE"
-    },
-    {
-        "name": "Intel Unite CAB File Component",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07226144M/1/CAB%20Files.zip"
-    },
-    {
-        "name": "Intel Unite Client Application 32-bit",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07222990M/4/Intel-Unite-Client-Application-32-bit_64D4J_WIN_4.2.25031.51_A00_03.EXE"
-    },
-    {
-        "name": "Intel Unite Client Application 64-bit",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07222980M/3/Intel-Unite-Client-Application-64-bit_429WG_WIN_4.2.25031.51_A00_02.EXE"
-    },
-    {
-        "name": "Intel Unite Extended Display Driver",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07223793M/4/Intel-Unite-Extended-Display-Driver_FPXDR_WIN_4.2.25031.0_A00_03.EXE"
-    },
-    {
-        "name": "Intel Unite File Transfer Component",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07223975M/3/Intel-Unite-File-Transfer-Component_PV7CM_WIN_4.2.25031.51_A00_02.EXE"
-    },
-    {
-        "name": "Intel Unite Hub Application",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07223207M/3/Intel-Unite-Hub-Application_H14K6_WIN_4.2.25031.51_A00_02.EXE"
-    },
-    {
-        "name": "Intel Unite Plugin for Skype for Business Installer",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2019-02-12T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05439931M/2/Intel-Unite-Plugin-for-Skype-for-Business-Installer_MTF5H_WIN_3.3.163.51_A00.EXE"
-    },
-    {
-        "name": "Intel Unite Plugin for Telemetry Application",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2019-02-12T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05439773M/2/Intel-Unite-Plugin-for-Telemetry-for-Business-Installer_XT34T_WIN_3.3.163.51_A00.EXE"
-    },
-    {
-        "name": "Intel Unite Protected Guest Access Plugin Application",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2019-02-12T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05439508M/2/Intel-Unite-Protected-Guest-Access-Plugin-Application_78R9H_WIN_3.3.165.51_A00.EXE"
-    },
-    {
-        "name": "Intel Unite Server Application",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2021-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER07223457M/4/Intel-Unite-Server-Application_VY9YD_WIN_4.2.25031.51_A00_03.EXE"
-    },
-    {
-        "name": "Intel Wireless 9260/9560/18265/8265/7265/3165 Bluetooth Driver",
-        "category": "Network, Ethernet & Wireless",
-        "importance": "critical",
-        "date": "2023-09-21T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05033497M/6/Intel-Wireless-9260-9560-18265-8265-7265-3165-Bluetooth_1CC7N_WIN_20.60.1_A22_02.EXE"
-    },
-    {
-        "name": "LiteOn CA3-8D256-Q11/CA3-8D512-Q11 PCIe NVMe SSD Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-03-04T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05480803M/13/LiteOn%20CA3-8D256-Q11_CA3-8D512-Q11%20W3WWY_ZPE.exe"
-    },
-    {
         "name": "LiteOn Solid State Drive Firmware Update for CAZ-82256-Q11/CAZ-82512-Q11",
         "category": "Storage",
         "importance": "recommended",
@@ -476,32 +315,11 @@
         "url": "https://dl.dell.com/FOLDER07151533M/2/LiteOn-Solid-State-Drive-Firmware-Update-for-CAZ-82256-Q11-CAZ-82512-Q11_0N4C4_WIN_2320.1112_A00_01.EXE"
     },
     {
-        "name": "Micron 1100 Series Solid-State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-10-29T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER04830771M/20/Micron%201100%20DKN86_ZPE.exe"
-    },
-    {
-        "name": "Micron 2200 PCIe NVMe Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-08-26T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06525848M/2/Micron-2200-PCIe-NVMe-Solid-State-Drive-Firmware_FDR7F_WIN64_2200.0160_A00_01.EXE"
-    },
-    {
         "name": "Micron 2200S PCIe NVMe Solid State Drive Firmware Update",
         "category": "Storage",
         "importance": "recommended",
         "date": "2021-05-07T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER07324081M/2/Micron-2200S-PCIe-NVMe-Solid-State-Drive-Firmware_3JG3G_WIN64_2200.1070_A00_01.EXE"
-    },
-    {
-        "name": "Micron Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-09-03T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05807799M/3/Micron-Solid-State-Drive-Firmware-Update_6J6FG_WIN64_1300.0030_A00_01.EXE"
     },
     {
         "name": "NVIDIA GeForce Desktop GT 730 DCH Graphics Driver",
@@ -530,13 +348,6 @@
         "importance": "critical",
         "date": "2024-10-23T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER12121767M/2/NVIDIA-GeForce-GT-10xx-GTX-1xx0-RTX-x0x0-Graphics_43MHD_WIN_32.0.15.6094_A00.EXE"
-    },
-    {
-        "name": "NVIDIA GeForce GT 730 Graphics Driver",
-        "category": "Video",
-        "importance": "recommended",
-        "date": "2019-12-06T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05787239M/1/nVIDIA-GeForce-GT-730-1050-1660-Graphics-Driver_XYY91_WIN_26.21.14.3160_A00.EXE"
     },
     {
         "name": "Qualcomm QCA61x4A/QCA6174A-XR/QCA9377 Wi-Fi and Bluetooth Driver",
@@ -595,20 +406,6 @@
         "url": "https://dl.dell.com/FOLDER08800672M/2/Samsung-PM991-Solid-State-Drive-Firmware-Update_38VKT_WIN64_2531.1039_A00_01.EXE"
     },
     {
-        "name": "Seagate Hard Disk Drive Firmware Update for ST500LM030/ST1000LM035",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-06-03T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05652318M/4/Seagate%20ST500LM030_ST1000LM035%20K1N86_ZPE.exe"
-    },
-    {
-        "name": "Seagate Hard Disk Drive Firmware Update for ST500LM035-2GJ17A",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-07-29T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05754571M/9/Seagate%20ST500LM035-2GJ17A%20F08K7_ZPE.exe"
-    },
-    {
         "name": "Seagate ST2000DM008 Hard Drive Firmware Update",
         "category": "Storage",
         "importance": "recommended",
@@ -616,88 +413,11 @@
         "url": "https://dl.dell.com/FOLDER07053241M/2/Seagate-ST2000DM008-Hard-Drive-Firmware-Update_PVYTW_WIN64_0.1003_A00_01.EXE"
     },
     {
-        "name": "Seagate ST2000LM007 Series Hard Disk Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2018-08-07T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05132716M/12/Seagate%20ST2000LM007%20X1P87_ZPE.exe"
-    },
-    {
-        "name": "Seagate ST500DM009 and ST1000DM010 Hard Disk Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-11-21T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05932767M/3/Seagate%20ST500DM009_ST1000DM010%20CP31H_ZPE.exe"
-    },
-    {
-        "name": "SK Hynix BC501 Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-09-05T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06555742M/8/SK%20Hynix%20BC501%20K3P7Y_ZPE.exe"
-    },
-    {
-        "name": "SK Hynix BC501A Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-09-29T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06609869M/2/SK-Hynix-BC501A-Solid-State-Drive-Firmware-Update_3R41W_WIN64_8000.2101_A00_01.EXE"
-    },
-    {
         "name": "SK Hynix BC511 Solid-State Drive Firmware Update",
         "category": "Storage",
         "importance": "recommended",
         "date": "2020-12-22T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER06881367M/2/SK-Hynix-BC511-Solid-State-Drive-Firmware-Update_467K0_WIN64_1100.4101_A00_01.EXE"
-    },
-    {
-        "name": "SK Hynix PC401 256 GB/512 GB/1 TB PCIe NVMe Solid-State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-03-13T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05495158M/14/SK%20Hynix%20PC401%20MCXM8_ZPE.exe"
-    },
-    {
-        "name": "SK Hynix PC601 SED Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-04-06T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06189661M/3/SK%20Hynix%20PC601%20SED%203XN86_ZPE.exe"
-    },
-    {
-        "name": "SK Hynix PC601 Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-05-30T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05624587M/8/SK%20Hynix%20PC601%204XTMN_ZPE.exe"
-    },
-    {
-        "name": "SK Hynix SC313 SED Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-04-23T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06216944M/2/SK%20Hynix_SC313%20SED_34X4J_ZPE.exe"
-    },
-    {
-        "name": "SK Hynix SC401 2.5 SATA Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-03-30T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06177733M/2/SK-Hynix-Solid-State-Drive-Firmware-Update_13PNX_WIN64_9000.0122_A00_01.EXE"
-    },
-    {
-        "name": "SK Hynix SC401 Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-04-03T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06177787M/2/SK-Hynix-Solid-State-Drive-Firmware-Update_56KC2_WIN64_9000.0122_A00_01.EXE"
-    },
-    {
-        "name": "SK Hynix Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-04-23T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06215544M/7/SK%20Hynix_SC311_J5YR3_ZPE.exe"
     },
     {
         "name": "SSSTC CL1 512GB Solid State Drive Firmware Update",
@@ -721,13 +441,6 @@
         "url": "https://dl.dell.com/FOLDER06845193M/3/Sunix-Serial-and-Parallel-Card-Driver_9MFWH_WIN64_9.0.4.1_A10_02.EXE"
     },
     {
-        "name": "Sunix Serial and Parallel Card Driver",
-        "category": "Modem/Communications",
-        "importance": "recommended",
-        "date": "2018-05-25T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER04964536M/5/Sunix-Serial-and-Parallel-Card-Driver_2JT77_WIN_9.0.2.0_A06_02.EXE"
-    },
-    {
         "name": "Sunix USB 3.1 Cypress Card Driver",
         "category": "Modem/Communications",
         "importance": "recommended",
@@ -735,88 +448,11 @@
         "url": "https://dl.dell.com/FOLDER05800724M/1/Sunix-USB31-Card-Cypress-Driver_FWMC1_WIN64_1.2.3.27_A07.EXE"
     },
     {
-        "name": "SupportAssist Update Plugin Application",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2019-12-26T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06016207M/2/SupportAssist-Update-Plugin-Application_WGFXM_WIN_5.0.1.10877_A00.EXE"
-    },
-    {
-        "name": "Toshiba MQ01ACF050 Hard Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2023-07-03T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER10233925M/2/FimwareUpdateUtility_3.00.0000_ZPE.exe"
-    },
-    {
-        "name": "Toshiba Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-08-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05755066M/11/Toshiba%20KXG50PNV1T02_KXG50PNV2T04%205J2MJ_ZPE.exe"
-    },
-    {
-        "name": "Toshiba Solid State Drive Firmware Update for KBG30ZMS128G/KBG30ZMS256G/KBG30ZMS512G",
-        "category": "Storage",
-        "importance": "critical",
-        "date": "2019-02-21T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05468362M/11/Toshiba%20KBG30ZMS128G_KBG30ZMS256G_KBG30ZMS512G%20JYNRC_ZPE.exe"
-    },
-    {
         "name": "Toshiba Solid State Drive Firmware Update for KBG40ZNSxxxx",
         "category": "Storage",
         "importance": "recommended",
         "date": "2021-04-29T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER07278768M/4/Toshiba-Solid-State-Drive-Firmware-Update-for-KBG40ZNSxxxx_TKNM3_WIN64_1041.0106_A00_03.EXE"
-    },
-    {
-        "name": "TOSHIBA Solid State Drive Firmware Update for KSG60ZSE256/KSG60ZMV256",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-01-14T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05408986M/17/Toshiba%20KSG60ZSE256G_KSG60ZSE512G_KSG60ZMV256G_KSG60ZMV512G%20N91D4_ZPE.exe"
-    },
-    {
-        "name": "Toshiba Solid State Drive Firmware Update for KXG50ZNV256G/KXG50ZNV512G/KXG50ZNV1T02",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-07-25T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05740707M/8/Toshiba%20KXG50ZNV256G_KXG50ZNV512G_KXG50ZNV1T02%207YXTM_ZPE.exe"
-    },
-    {
-        "name": "Toshiba Solid State Drive Firmware Update for KXG5AZNV256G/KXG5AZNV512G/KXG5AZNV1T02",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-08-06T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05754953M/10/Toshiba%20KXG5AZNV256G_KXG5AZNV512G_KXG5AZNV1T02%204JGV3_ZPE.exe"
-    },
-    {
-        "name": "Toshiba Solid-state Drive Firmware Update for KXG60PNV512G/KXG60PNV1T02/KXG60PNV2T04",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-10-07T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05857365M/2/Toshiba-Solid-state-Drive-Firmware-Update-for-KXG60PNV512G-KXG60PNV1T02-KXG60PNV2T04_D79CH_WIN64_1070.4103_A00_01.EXE"
-    },
-    {
-        "name": "Toshiba Solid-state Drive Firmware Update for KXG60ZNV256G/KXG60ZNV512G/KXG60ZNV1T02",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-10-14T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05846240M/2/Toshiba-Solid-state-Drive-Firmware-Update-for-KXG60ZNV256G-KXG60ZNV512G-KXG60ZNV1T02_7RY97_WIN64_1060.4106_A00_01.EXE"
-    },
-    {
-        "name": "Toshiba Solid-state Drive Firmware Update for KXG6AZNV256G/KXG6AZNV512G/KXG6AZNV1T02",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2019-10-07T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER05846242M/2/Toshiba-Solid-state-Drive-Firmware-Update-for-KXG6AZNV256G-KXG6AZNV512G-KXG6AZNV1T02_4D69K_WIN64_1060.5105_A00_01.EXE"
-    },
-    {
-        "name": "USB Type-C Status Display Application",
-        "category": "Application",
-        "importance": "recommended",
-        "date": "2018-05-21T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER04867333M/5/USB-Type-C-Status-Display-Application_576N6_WIN64_2.1.1325.0_A00_02.EXE"
     },
     {
         "name": "Waves MaxxAudio Pro Application",
@@ -831,12 +467,5 @@
         "importance": "recommended",
         "date": "2021-09-29T00:00:00.000Z",
         "url": "https://dl.dell.com/FOLDER07700894M/3/Western-Digital-Corp-SN730-PCIe-NVMe-Solid-State_WVWCD_WIN64_1117.0012_A00_01.EXE"
-    },
-    {
-        "name": "Western Digital Corp Solid State Drive Firmware Update",
-        "category": "Storage",
-        "importance": "recommended",
-        "date": "2020-06-01T00:00:00.000Z",
-        "url": "https://dl.dell.com/FOLDER06283207M/2/Western-Digital-Corp-Solid-State-Drive-Firmware-Update_FFK91_WIN64_2024.0012_A00_01.EXE"
     }
 ]
